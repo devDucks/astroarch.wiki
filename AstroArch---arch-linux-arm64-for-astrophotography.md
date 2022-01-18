@@ -14,3 +14,6 @@ By default `AstroArch` will start a hostpot called `AstroArch`, to connect to th
 VNC
 noVNC is installed and it will start by default, once you find your raspberry pi IP connect to it through your browser typing
 `http://RASPBERRY_IP:8000/vnc.html`, you won't be prompted by any password! Welcome to astro arch!
+
+### Reporting issue
+Being this is an **very** early alpha stage, should you find any issue please report them here https://github.com/MattBlack85/astroarch/issues this will help me tracking them and ship a fix for them
