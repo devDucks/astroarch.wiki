@@ -1,0 +1,16 @@
+Welcome to the astroarch wiki!
+
+### Download
+Please use this link to download astroarch tar gzipped img file => https://drive.google.com/file/d/1Q2mmFmzd2WR7r6ZwnPHxqumdgx35RqD6/view?usp=sharing
+
+### Burn the img to an SD
+TODO
+
+### First boot
+After you burned the .img file to your SD, insert it and boot the system, you'll be logged in as user `astronaut`, the password (for sudoing and similar things) is `astro`
+
+By default `AstroArch` will start a hostpot called `AstroArch`, to connect to that WiFi network use the password `astronomy`
+
+VNC
+noVNC is installed and it will start by default, once you find your raspberry pi IP connect to it through your browser typing
+`http://RASPBERRY_IP:8000/vnc.html`, you won't be prompted by any password! Welcome to astro arch!
