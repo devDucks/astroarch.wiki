@@ -3,7 +3,7 @@
 ArchLinux does not use `apt` to manage packages but `pacman`, to update all of your packages use `sudo pacman -Syu`
 
 
-==============================================================================================================
+===============================================================================================
 
 
 **I tried to update my packges but I see some error about GPG keys**
